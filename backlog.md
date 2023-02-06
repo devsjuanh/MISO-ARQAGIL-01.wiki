@@ -5,7 +5,7 @@ En esta sección se encuentra el backlog de HU de arquitectura identificadas en 
 |Código | HU |
 |-- | --|
 | HUARQ01 | Como vendedor cuando selecciones crear pedido dado que el sistema opera con alta demanda quiero poder crear un nuevo pedido para concretar la venta de productos a un cliente. Esto debe suceder el 99.9% de las veces. |
-| HUARQ02 | | 
+| HUARQ02 | COMO modulo de logistica, CUANDO deba calcualr la ruta de entrega DADO QUE el sistema este en operación normal en producción QUIERO buscar la optimización del espacio del espacio dentro del camión PARA minimizar los viajes y aprovechar la ruta de entrega de la mejor forma ESTO DEBE SUCEDER en las noches de lunes a viernes | 
 | HUARQ03 | |
 | HUARQ04 | |
 | HUARQ05 | COMO vendedor, CUANDO consulte la existencia de un prodcuto en bodega DADO QUE el sistema este en operación normal desde el cliente móvil en producción QUIERO obtener las unidades disponibles para la venta y la posible fecha de entrega PARA acordar con un cliente la venta de ciertos productos y su fecha de entrega ESTO DEBE SUCEDER en menos de dos segundos |
