@@ -3,7 +3,7 @@
 En esta sección se encuentra el backlog de HU de arquitectura identificadas en el desarrollo del proyecto CCP.
 
 |Código | HU | RESPONSABLE |
-|-- | --|
+|-- | -- | --|
 | HUARQ01 | COMO vendedor, CUANDO este creando un pedido en el sistema DADO QUE este opere con alta demanda QUIERO obtener las unidades disponibles para la venta y la posible fecha de entrega PARA acordar con un cliente la venta de ciertos productos ESTO DEBE SUCEDER el 99,99% de las veces | nf.ortiz@uniandes.edu.co |
 | HUARQ02 | COMO modulo de logistica, CUANDO deba calcular la ruta de entrega DADO QUE el sistema este en operación normal en producción de lunes a viernes en las noches QUIERO buscar la optimización del espacio del espacio dentro del camión PARA minimizar los viajes y aprovechar la ruta de entrega de la mejor forma ESTO DEBE SUCEDER 99,99% de las veces | nf.ortiz@uniandes.edu.co |
 | HUARQ03 | COMO aplicación móvil, CUANDO los usuarios se encuentren interactuando con el sistema DADO QUE el sistema tenga fallas de comunicación QUIERO permitir la operación normal del sistema en modo offline PARA actualizar el estado del sistema cuando se recupere de las fallas presentadas ESTO DEBE SUCEDER el 100% de las veces que se afecte la comunicación | nf.ortiz@uniandes.edu.co |
