@@ -1,4 +1,4 @@
-## [Home](Home)
+# [Home](Home)
 ## Visión Arquitectura
 * [Diagrama de contexto](context_diagram)
 * [Diagrama de Despliegue](deploy_diagram)
