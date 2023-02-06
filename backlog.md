@@ -11,7 +11,7 @@ En esta sección se encuentra el backlog de HU de arquitectura identificadas en 
 | HUARQ05 | COMO vendedor, CUANDO consulte la existencia de un prodcuto en bodega DADO QUE el sistema este en operación normal desde el cliente móvil en producción QUIERO obtener las unidades disponibles para la venta y la posible fecha de entrega PARA acordar con un cliente la venta de ciertos productos y su fecha de entrega ESTO DEBE SUCEDER en menos de dos segundos |
 | HUARQ06 | COMO vendedor, CUANDO registre una orden de pedido DADO QUE el sistema este en operación normal en producción QUIERO proporcionarle al cliente información que permita acordar las condiciones de una venta PARA indicarle la fecha de envio estimado, así como la viabilidad de cumplir dicho pedido ESTO DEBE SUCEDER en menos de tres segundos |
 | HUARQ07 | |
-| HUARQ08 | COMO equipo de entrega dentro del camíón, CUANDO ocurran cambios en la ruta de distribución DADO QUE el sistema este en operación normal en producción QUIERO generar notificaciones y ajustes de la ruta de entrega en tiempo cercano al real PARA alimentar los tableros de control con información de entrega tal como este ocurriendo ESTO DEBE SUCEDER en menos de dos segundos |
+| HUARQ08 | COMO equipo de entrega dentro del camíón, CUANDO ocurran cambios en la ruta de distribución DADO QUE el sistema este en operación normal en producción QUIERO generar notificaciones y ajustes de la ruta de entrega en tiempo cercano al real que pueda alimentar los tableros de control PARA recalcular la ruta a seguir ESTO DEBE SUCEDER en menos de dos segundos |
 | HUARQ09 | |
 | HUARQ10 | |
 | HUARQ11 | |
