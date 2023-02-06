@@ -8,7 +8,7 @@ En esta sección se encuentra el backlog de HU de arquitectura identificadas en 
 | HUARQ02 | | 
 | HUARQ03 | |
 | HUARQ04 | |
-| HUARQ05 | |
+| HUARQ05 | COMO vendedor, CUANDO consulte la existencia de un prodcuto en bodega DADO QUE el sistema este en operación normal desde el cliente móvil en producción QUIERO obtener las unidades disponibles para la venta y la posible fecha de entrega PARA acordar con un cliente la venta de ciertos productos y su fecha de entrega ESTO DEBE SUCEDER en menos de dos segundos |
 | HUARQ06 | |
 | HUARQ07 | |
 | HUARQ08 | |
