@@ -26,9 +26,9 @@ En esta sección se encuentra el backlog de HU de arquitectura identificadas en 
 
 |Código | HU | RESPONSABLE |
 |-- | -- | --|
-| HUARQ13 |  | nf.ortiz@uniandes.edu.co |
-| HUARQ14 |  | nf.ortiz@uniandes.edu.co |
-| HUARQ15 |  | nf.ortiz@uniandes.edu.co |
+| HUARQ13 | COMO cliente, CUANDO cree una orden de compra DADO QUE el sistema este en operación normal en producción QUIERO que solo las personas autorizadas puedan ver la orden PARA conservar mi privacidad ESTO DEBE SUCEDER 100% de las veces. | nf.ortiz@uniandes.edu.co |
+| HUARQ14 | COMO cliente, CUANDO consulte una orden de compra DADO QUE el sistema este en operación normal en producción QUIERO que solo yo pueda modificar la cantidad de productos en la orden PARA recibir la cantidad de productos de acuerdo a mi presupuesto ESTO DEBE SUCEDER 100% de las veces. | nf.ortiz@uniandes.edu.co |
+| HUARQ15 | COMO cliente, CUANDO consulte los productos disponibles para comprar DADO QUE el sistema este en operación normal en producción QUIERO que solo las personas autorizadas puedan ver el precio al cual me venden los productos PARA conservar mi privacidad y mantener el negocio competitivo ESTO DEBE SUCEDER 100% de las veces. | nf.ortiz@uniandes.edu.co |
 | HUARQ16 | COMO vendendor, CUANDO registre una orden de venta DADO QUE el sistema este en operación normal en producción QUIERO realizar una venta asegurandose la identidad del usuario que la registra PARA realizar un proceso de doble factor de autenticación que me permita comprobar que la fuente es el usuario que esta realizando la operación ESTO DEBE SUCEDER el 100% de las veces | jc.hernandezp1@uniandes.edu.co |
 | HUARQ17 | COMO vendedor, CUANDO acceda al sistema DADO QUE el sistema este en operación normal en producción QUIERO proporcionar toda la información relacionada al usuario PARA permitir el acceso a unicamente la información que este relacionada al usuario autenticado en el sistema  ESTO DEBE SUCEDER el 100% de las veces | jc.hernandezp1@uniandes.edu.co |
 | HUARQ18 | COMO modulo comercial, CUANDO interactue con entidades financieras DADO QUE el sistema este en operación normal en producción QUIERO poder realizar transacciones monetarias a través de entidades financieras de manera segura PARA establecer un canal de comunicaciones con las entidades financiar, el cual este encriptado, garantizando que los datos sensibles no sea interceptados por atacantes externos ESTO DEBE SUCEDER el 100% de las veces | jc.hernandezp1@uniandes.edu.co |
