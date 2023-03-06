@@ -4,6 +4,5 @@ Este repositorio es creado en el marco de desarrollo del primer ciclo de 2023 pa
 
 
 ## Miembros del equipo:
-* Andres Esteban Silva Sanchez
 * Nixon Fernando Ortiz Suarez.
 * Juan Camilo Hernandez Parra
