@@ -1,5 +1,7 @@
 # BACKLOG DE HISTORIAS DE ARQUITECTURA
 
+
+## Sprint 1
 En esta sección se encuentra el backlog de HU de arquitectura identificadas en el desarrollo del proyecto CCP.
 
 |Código | HU | RESPONSABLE |
@@ -16,3 +18,17 @@ En esta sección se encuentra el backlog de HU de arquitectura identificadas en 
 | HUARQ10 | COMO modulo de productos, CUANDO se consulte el inventario de productos DADO QUE el sistema opere con alta demanda QUIERO controlar la salida e ingreso de productos en la bodega PARA permitir la operación normal del sistema evitando la perdia de productos ESTO DEBE SUCEDER 99,99% de las veces  | ae.silva10@uniandes.edu.co |
 | HUARQ11 |COMO equipo de compras, CUANDO ingrese al sistema a realizar una compra DADO QUE este se encuentre en operación normal en producción QUIERO poder realizar los calculos necesarios según las proyecciones de compras PARA determinar la cantidad exacta de productos que satisfagan las demandas de los clientes ESTO DEBE SUCEDER 99,9999% de las veces  | ae.silva10@uniandes.edu.co |
 | HUARQ12 | COMO modulo comercial, CUANDO interactue con entidades financieras DADO QUE el sistema este en operación normal en producción QUIERO poder realizar transacciones monetarias a través de entidades financieras PARA realizar la compra o venta de productos ESTO DEBE SUCEDER 99,9999% de las veces  | ae.silva10@uniandes.edu.co |
+
+
+
+## Sprint 2
+En esta sección se encuentra el backlog de HU de arquitectura identificadas en el desarrollo del proyecto CCP.
+
+|Código | HU | RESPONSABLE |
+|-- | -- | --|
+| HUARQ13 |  | nf.ortiz@uniandes.edu.co |
+| HUARQ14 |  | nf.ortiz@uniandes.edu.co |
+| HUARQ15 |  | nf.ortiz@uniandes.edu.co |
+| HUARQ16 |  | jc.hernandezp1@uniandes.edu.co |
+| HUARQ17 |  | jc.hernandezp1@uniandes.edu.co |
+| HUARQ18 |  | jc.hernandezp1@uniandes.edu.co |
